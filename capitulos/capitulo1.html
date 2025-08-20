@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 1: O Peso na Mente</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+
+    <style>
+        /* Estilos gerais do corpo do texto */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: #f8f9fa;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+            line-height: 1.2;
+        }
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 0.5em;
+        }
+        h2 {
+            font-size: 1.8em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5em;
+            margin-top: 2.5em;
+        }
+        h3 {
+            font-size: 1.4em;
+            color: #34495e;
+        }
+        h4 {
+            font-size: 1.2em;
+            color: #34495e;
+            margin-bottom: 0.5em;
+        }
+        p {
+            margin-bottom: 1em;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 1em;
+        }
+        li {
+            margin-bottom: 0.5em;
+        }
+        .author {
+            text-align: center;
+            font-size: 1.2em;
+            color: #555;
+            margin-top: 1em;
+        }
+        .section-break {
+            border: 0;
+            height: 1px;
+            background: #dee2e6;
+            margin: 3em 0;
+        }
+        .exercise, .reflection-questions {
+            background-color: #e9ecef;
+            border-left: 5px solid #007bff;
+            padding: 1.5em;
+            margin-top: 2em;
+            margin-bottom: 2em;
+            border-radius: 4px;
+        }
+        .exercise h4, .reflection-questions h4 {
+            color: #0056b3;
+        }
+        .container {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+        .pagination-nav {
+            margin-top: 3em;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* NOVOS ESTILOS PARA NAVBAR */
+        .navbar {
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            margin-bottom: 3em;
+            padding: 0.8em 1.5em;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.4em;
+            color: #2c3e50 !important;
+        }
+        .nav-link {
+            color: #34495e !important;
+            font-weight: 500;
+            padding: 0.5em 1em;
+            transition: color 0.3s ease-in-out;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #007bff !important;
+            background-color: #e9f5ff;
+            border-radius: 5px;
+        }
+        .navbar-toggler {
+            border: none;
+        }
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+
+        /* NOVOS ESTILOS PARA IMAGENS */
+        figure {
+            margin: 2.5em auto;
+            padding: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            background-color: #fff;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            max-width: 100%;
+            display: block;
+        }
+        figure.cover-image img, figure.chapter-image img {
+            border-radius: 0;
+            box-shadow: none;
+            transition: transform 0.3s ease-in-out;
+        }
+        figure img:hover {
+            transform: scale(1.02);
+        }
+        figcaption {
+            background-color: #f0f4f7;
+            padding: 0.8em 1em;
+            color: #4a5d73;
+            font-size: 0.85em;
+            text-align: center;
+            border-top: 1px solid #e0e6eb;
+        }
+        figure.cover-image {
+            width: 80%;
+            max-width: 400px;
+        }
+        figure.cover-image img {
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+        figure.cover-image figcaption {
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+        figure.chapter-image img {
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        figure.chapter-image figcaption {
+            border-radius: 0 0 8px 8px;
+        }
+        figure.profile-image img {
+            border-radius: 50%;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        figure.profile-image figcaption {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="../index.html">A Jornada da Consciência</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="../index.html">Início</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="capitulo1.html">Capítulo 1</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulo2.html">Capítulo 2</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulo3.html">Capítulo 3</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulo4.html">Capítulo 4</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulo5.html">Capítulo 5</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulo6.html">Capítulo 6</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="../sobre-o-autor.html">Sobre o Autor</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="../agradecimentos-e-recursos.html">Agradecimentos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <h1>Capítulo 1: O Peso na Mente: Um Sinal, Não uma Loucura</h1>
+        </header>
+
+        <hr class="section-break">
+
+        <figure class="chapter-image">
+            <img src="http://googleusercontent.com/image_generation_content/18" alt="Imagem do Capítulo 1: O Peso na Mente" class="img-fluid">
+            <figcaption>O peso da mente sobrecarregada, e o vislumbre da clareza.</figcaption>
+        </figure>
+
+        <h3>A Sensação Misteriosa e Inquietante</h3>
+        <p>Você já sentiu como se sua cabeça estivesse pesada, cheia demais, ou como se houvesse uma névoa densa dificultando o pensamento claro? Essa sensação, muitas vezes acompanhada de uma inquietude interna, pode ser desconfortável e até assustadora. Ela nos faz questionar: "Estou ficando louco?", "Será que é só coisa da minha cabeça?". A boa notícia – e é crucial que você internalize isso – é que esse **"peso na cabeça" não é loucura**. Longe disso. É um sinal. Uma mensagem. E como toda mensagem, ela merece ser ouvida e decifrada.</p>
+        <p>Essa sensação é incrivelmente comum na experiência humana. Em um mundo de ritmo acelerado, com excesso de informações, pressões constantes e incertezas diárias, nossa mente está sempre trabalhando, processando, analisando. É natural que, às vezes, ela se sobrecarregue.</p>
+        <p>Pense na sua mente como um computador de alto desempenho. Ele pode lidar com muitas tarefas ao mesmo tempo, mas se você abrir programas demais, rodar várias aplicações pesadas e nunca desligá-lo, ele vai começar a travar, ficar lento e talvez até superaquecer. Esse "peso" que você sente é o equivalente mental desse superaquecimento. É o seu sistema avisando que algo precisa de atenção.</p>
+
+        <h3>As Raízes do Peso: Decifrando os Sinais</h3>
+        <p>O que exatamente causa esse peso e essa sensação de confusão? As origens são variadas e, muitas vezes, interligadas. Compreender a fonte é o primeiro passo para aliviar o sintoma.</p>
+
+        <h4>1. Sobrecarga Cognitiva: A Mente Cheia Demais</h4>
+        <p>Imagine sua mente como um armário. Se você continua jogando roupas lá dentro sem nunca arrumar, em pouco tempo ele estará transbordando, e será impossível encontrar o que você precisa. A sobrecarga cognitiva funciona de forma semelhante.</p>
+        <p>Vivemos na era da informação. Somos bombardeados por notícias (muitas vezes negativas), e-mails, mensagens, redes sociais, prazos de trabalho, contas a pagar, decisões familiares, e uma infinidade de estímulos. Nosso cérebro, apesar de ser uma máquina extraordinária, tem um limite para a quantidade de informação que pode processar de forma eficiente em um determinado período.</p>
+        <p>Quando estamos em estado de sobrecarga:</p>
+        <ul>
+            <li><strong>Decisões se tornam exaustivas:</strong> Até as escolhas mais simples parecem monumentais.</li>
+            <li><strong>A atenção se dispersa:</strong> Fica difícil focar em uma única tarefa ou conversa.</li>
+            <li><strong>A memória falha:</strong> Você esquece coisas triviais ou tem dificuldade de reter novas informações.</li>
+            <li><strong>Há uma sensação de "névoa cerebral":</strong> Você sabe que precisa pensar, mas as ideias parecem escorregar.</li>
+        </ul>
+        <p>Essa exaustão mental é um contribuinte enorme para o "peso na cabeça". É o cérebro dizendo: "Preciso de uma pausa para organizar tudo isso!".</p>
+
+        <h4>2. Ansiedade e Preocupação: O Futuro Incerto no Presente</h4>
+        <p>A ansiedade é, fundamentalmente, uma preocupação excessiva com o futuro. Ela nos arrasta para cenários hipotéticos, muitos deles negativos, e nos faz viver essas possibilidades como se fossem a realidade do agora. Quando você se preocupa demais, seu cérebro entra em um estado de alerta constante. É como se um alarme interno estivesse sempre tocando.</p>
+        <p>Essa ativação contínua gera uma descarga de hormônios do estresse, como o cortisol, que afeta diretamente sua capacidade de pensar com clareza. Você pode sentir:</p>
+        <ul>
+            <li><strong>Tensão muscular:</strong> Especialmente na região da cabeça, pescoço e ombros.</li>
+            <li><strong>Dificuldade de relaxar:</strong> Mesmo em momentos de repouso, a mente continua acelerada.</li>
+            <li><strong>Medo de errar:</strong> A pressão para tomar a decisão "certa" é paralisante.</li>
+            <li><strong>Ruminação:</strong> Pensamentos repetitivos e circulares sobre um problema ou situação.</li>
+        </ul>
+        <p>A preocupação é um esforço mental extenuante que não resolve o problema real, mas sim consome sua energia e gera essa sensação de peso e fadiga mental. Você está carregando o peso de futuros que ainda não existem.</p>
+
+        <h4>3. Perfeccionismo: A Busca Incessante pelo Impecável</h4>
+        <p>O perfeccionismo, embora muitas vezes visto como uma qualidade, pode ser uma armadilha exaustiva. A busca incessante por fazer tudo de forma impecável, sem margem para erros, cria uma pressão interna brutal.</p>
+        <p>Pessoas perfeccionistas frequentemente:</p>
+        <ul>
+            <li><strong>Gastam horas a mais em tarefas:</strong> Revendo e corrigindo o que já está bom o suficiente.</li>
+            <li><strong>Têm medo de começar:</strong> A barreira de "tem que ser perfeito" as impede de agir.</li>
+            <li><strong>Ficam frustradas com pequenos erros:</strong> Transformando-os em grandes falhas.</li>
+            <li><strong>Se criticam severamente:</strong> Nunca se sentem boas o suficiente, não importa o quão bem-sucedidas sejam.</li>
+        </ul>
+        <p>Essa autocrítica e a pressão constante para atingir padrões inatingíveis consomem uma quantidade imensa de energia mental. A mente está sempre em alerta, buscando falhas, o que naturalmente leva a um cansaço e a um "peso" persistente. É o peso de uma expectativa irreal.</p>
+
+        <h4>4. Dúvida: O Caminho Incerto</h4>
+        <p>A dúvida é uma parte natural da jornada humana. Seja sobre uma decisão importante na carreira, um relacionamento, um investimento, ou até mesmo sobre o propósito da vida, a incerteza pode ser paralisante.</p>
+        <p>Quando a dúvida se instala:</p>
+        <ul>
+            <li><strong>Você pondera demais:</strong> Analisando prós e contras exaustivamente, sem chegar a uma conclusão.</li>
+            <li><strong>Busca validação externa constante:</strong> Sem confiar na sua própria intuição.</li>
+            <li><strong>Sente-se indeciso e preso:</strong> Com medo de seguir em frente e de arriscar.</li>
+        </ul>
+        <p>Essa oscilação mental, a incapacidade de se comprometer com um caminho, gera um atrito interno significativo. É como ter vários "eus" puxando em direções diferentes. Essa batalha interna cria o "peso" da indecisão e da incerteza, pois a mente está em um estado de limbo, sem resolução.</p>
+
+        <h3>O Que Fazer Quando o Peso Bate: Estratégias Práticas para Aliviar</h3>
+        <p>A boa notícia é que, uma vez que você reconhece e decifra os sinais, há muito que pode ser feito para aliviar esse peso e recuperar a clareza mental.</p>
+
+        <h4>1. Dê um Descanso à Sua Mente: A Arte de Desconectar</h4>
+        <p>Assim como um corpo cansado precisa de repouso, uma mente sobrecarregada precisa de uma pausa. Não se trata de procrastinação, mas de **recuperação intencional**.</p>
+        <ul>
+            <li><strong>Pausa Ativa:</strong> Faça algo relaxante que não exija esforço mental. Pode ser uma caminhada na natureza, ouvir música instrumental, pintar, cozinhar por prazer, ou praticar um hobby manual. O objetivo é engajar seus sentidos de uma forma que permita à sua mente "desligar" o modo de processamento de problemas.</li>
+            <li><strong>Desconecte-se Digitalmente:</strong> Por um período, afaste-se de telas. Desligue notificações, evite redes sociais e notícias. O fluxo constante de informações digitais é um dos maiores contribuintes para a sobrecarga cognitiva.</li>
+            <li><strong>Priorize o Sono:</strong> A privação do sono é um fator enorme que agrava o peso mental. Garanta que você está dormindo o suficiente e com qualidade.</li>
+        </ul>
+
+        <h4>2. Divida o Problema em Partes Menores: A Estratégia do Salame</h4>
+        <p>Um problema grande e complexo pode parecer esmagador. É como tentar engolir um salame inteiro de uma vez. A estratégia é simples: **fatie-o**.</p>
+        <ul>
+            <li><strong>Identifique o "problema maior":</strong> O que está realmente pesando?</li>
+            <li><strong>Quebre em tarefas menores e gerenciáveis:</strong> O que é o próximo passo *mínimo* que você pode dar?</li>
+            <li><strong>Foque em uma coisa por vez:</strong> Em vez de pensar em todo o projeto, pense na primeira etapa, depois na segunda. Isso torna a tarefa menos intimidadora e mais realizável, diminuindo a ansiedade e a sobrecarga.</li>
+        </ul>
+
+        <h4>3. Compartilhe o Fardo: A Força da Conversa</h4>
+        <p>Você não precisa carregar esse peso sozinho. **Conversar com alguém de confiança** pode ser incrivelmente libertador.</p>
+        <ul>
+            <li><strong>Um amigo ou familiar:</strong> Alguém que te escute sem julgamento e ofereça apoio. Às vezes, apenas verbalizar o que está na sua cabeça já alivia o peso.</li>
+            <li><strong>Um mentor ou colega:</strong> Se o peso está relacionado ao trabalho ou a uma área específica, alguém com experiência pode oferecer uma nova perspectiva ou conselho prático.</li>
+            <li><strong>Um profissional:</strong> Se o peso é persistente, avassalador ou interfere significativamente na sua vida diária, buscar ajuda de um psicólogo, terapeuta ou psiquiatra é um ato de coragem e autocuidado. Eles podem oferecer ferramentas e estratégias personalizadas para lidar com ansiedade, estresse e sobrecarga.</li>
+        </ul>
+
+        <h4>4. Anote Seus Pensamentos: Organize o Caos Interno</h4>
+        <p>A mente muitas vezes parece um novelo de lã emaranhado quando estamos sob estresse. **Colocar os pensamentos no papel** é como desemaranhar esse novelo, dando-lhes forma e clareza.</p>
+        <ul>
+            <li><strong>Diário:</strong> Escreva livremente sobre o que está te preocupando, seus medos, suas dúvidas. Não se preocupe com a gramática ou a lógica. Apenas esvazie a mente.</li>
+            <li><strong>Listas:</strong> Faça listas de tarefas, de preocupações, de ideias. Organizar visualmente ajuda a mente a processar.</li>
+            <li><strong>Mapas Mentais:</strong> Para problemas complexos, um mapa mental pode ajudar a conectar ideias e ver a situação de uma perspectiva mais ampla.</li>
+        </ul>
+        <p>O ato físico de escrever (ou digitar) ajuda a tirar os pensamentos de dentro da sua cabeça, onde eles parecem maiores e mais caóticos, e colocá-los "do lado de fora", onde você pode vê-los com mais objetividade.</p>
+
+        <h4>5. Pratique a Aceitação e a Confiança: Abrace a Jornada</h4>
+        <p>Às vezes, parte do peso vem da nossa resistência ao que é. Aceitar que a vida é incerta, que erros acontecem e que nem tudo pode ser controlado é um passo poderoso.</p>
+        <ul>
+            <li><strong>Aceite que a dúvida é natural:</strong> Em vez de lutar contra ela, reconheça que é parte do processo de tomada de decisão.</li>
+            <li><strong>Confie no processo:</strong> Nem sempre vemos o resultado final imediatamente. Há uma jornada, e é importante confiar que você está dando o seu melhor com as informações que tem.</li>
+            <li><strong>Seja gentil consigo mesmo:</strong> Permita-se não ser perfeito. Celebre pequenos progressos e aprenda com os deslizes sem se autoflagelar.</li>
+        </ul>
+
+        <div class="exercise">
+            <h4>Exercícios Práticos para o Capítulo 1</h4>
+            <ol>
+                <li>
+                    <strong>O "Descarrego" da Mente</strong>
+                    <p><strong>Objetivo:</strong> Aliviar a sobrecarga cognitiva e a ruminação.</p>
+                    <p><strong>Como fazer:</strong> Separe 15-20 minutos em um local tranquilo. Pegue um caderno e uma caneta (ou abra um documento em branco no computador). Sem filtros e sem julgamento, comece a escrever tudo o que está na sua mente: preocupações, tarefas pendentes, medos, ideias, fragmentos de conversas, o que quer que esteja ocupando seus pensamentos. Escreva sem parar, até que a mente se sinta mais vazia. Não se preocupe com a organização ou coerência; o objetivo é "descarregar".</p>
+                    <p><strong>Dica:</strong> Faça isso regularmente, talvez uma vez por semana, ou sempre que sentir o "peso" começar a surgir.</p>
+                </li>
+                <li>
+                    <strong>A Pausa Consciente de 5 Minutos</strong>
+                    <p><strong>Objetivo:</strong> Praticar a desconexão e trazer a atenção para o presente.</p>
+                    <p><strong>Como fazer:</strong> Escolha um momento do dia (pode ser entre tarefas, no meio do trabalho, ou antes de dormir). Coloque um alarme para 5 minutos. Durante esses 5 minutos, você vai se abster de qualquer estímulo digital ou tarefa. Apenas foque em um dos seus sentidos:</p>
+                    <ul>
+                        <li><strong>Audição:</strong> Concentre-se nos sons ao seu redor, sem julgá-los.</li>
+                        <li><strong>Visão:</strong> Observe um objeto fixo em detalhes, notando cores, texturas, formas.</li>
+                        <li><strong>Tato:</strong> Sinta a cadeira onde está sentado, a roupa em sua pele, o vento.</li>
+                        <li><strong>Paladar (se estiver comendo/bebendo):</strong> Saboreie cada mordida ou gole.</li>
+                        <li><strong>Olfato:</strong> Preste atenção aos cheiros no ambiente.</li>
+                    </ul>
+                    <p><strong>Dica:</strong> Se a mente divagar (e ela vai!), gentilmente traga-a de volta para o sentido que você escolheu.</p>
+                </li>
+                <li>
+                    <strong>O Contrato do Perfeito Imperfeito</strong>
+                    <p><strong>Objetivo:</strong> Reduzir a pressão do perfeccionismo e aceitar a imperfeição.</p>
+                    <p><strong>Como fazer:</strong> Escolha uma tarefa (pequena ou grande) que você tende a procrastinar ou se sobrecarregar por querer que seja perfeita. Antes de começar, faça um "contrato" consigo mesmo: "Vou fazer [tarefa X] com o meu melhor esforço, mas permitindo que seja 'bom o suficiente' e não 'perfeito'. Vou aceitar qualquer erro como parte do aprendizado e não vou me criticar por ele." Cumpra a tarefa com essa mentalidade.</p>
+                    <p><strong>Dica:</strong> Ao final, reflita sobre como foi a experiência. Você se sentiu mais leve? Concluiu a tarefa mais rapidamente? Anote suas percepções.</p>
+                </li>
+            </ol>
+        </div>
+
+        <div class="reflection-questions">
+            <h4>Perguntas para Reflexão</h4>
+            <ol>
+                <li>Qual dos "sinais do peso na mente" (sobrecarga cognitiva, ansiedade, perfeccionismo, dúvida) você identifica como o mais predominante em sua vida neste momento? Por quê?</li>
+                <li>De 0 a 10, o quanto você se permite "desconectar" e dar um descanso genuíno à sua mente? O que o impede de fazer isso com mais frequência?</li>
+                <li>Qual é a maior preocupação ou decisão que está gerando mais "peso" na sua cabeça atualmente? Como você pode começar a "fatiá-la" em pequenos passos?</li>
+                <li>Com quem você se sentiria mais confortável em compartilhar o que está sentindo? Se não há ninguém, que passo você pode dar para encontrar um apoio (seja um amigo, familiar ou profissional)?</li>
+                <li>Pensando em uma área da sua vida onde o perfeccionismo atua, qual seria um "erro" que você poderia se permitir cometer para praticar a aceitação e a gentileza consigo mesmo?</li>
+            </ol>
+        </div>
+
+        <h3>O Primeiro Passo Para a Leveza</h3>
+        <p>Saber que esse "peso na cabeça" não é loucura, mas sim um sinal de que sua mente está trabalhando duro e precisa de atenção, já é um passo gigantesco. É um convite para o autocuidado mental e emocional. Você está fazendo a coisa certa ao se questionar e buscar entender o que está acontecendo dentro de você. Essa autoconsciência é a chave para transformar o peso em leveza e a confusão em clareza.</p>
+        <p>Lembre-se: você não está sozinho nessa jornada. Muitas pessoas sentem o mesmo. O importante é reconhecer, validar seus sentimentos e tomar ações, por menores que sejam, para aliviar esse fardo.</p>
+
+        <hr class="section-break">
+
+        <nav class="pagination-nav">
+            <a href="../index.html" class="btn btn-outline-primary">&larr; Voltar ao Início</a>
+            <a href="capitulo2.html" class="btn btn-primary">Próximo Capítulo &rarr;</a>
+        </nav>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/6fm3k7R6x7w" crossorigin="anonymous"></script>
+</body>
+</html>

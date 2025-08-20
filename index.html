@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Jornada da Consciência - Início</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+
+    <style>
+        /* Estilos gerais do corpo do texto */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: #f8f9fa;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+            line-height: 1.2;
+        }
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 0.5em;
+        }
+        h2 {
+            font-size: 1.8em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5em;
+            margin-top: 2.5em;
+        }
+        h3 {
+            font-size: 1.4em;
+            color: #34495e;
+        }
+        h4 {
+            font-size: 1.2em;
+            color: #34495e;
+            margin-bottom: 0.5em;
+        }
+        p {
+            margin-bottom: 1em;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 1em;
+        }
+        li {
+            margin-bottom: 0.5em;
+        }
+        .author {
+            text-align: center;
+            font-size: 1.2em;
+            color: #555;
+            margin-top: 1em;
+        }
+        .section-break {
+            border: 0;
+            height: 1px;
+            background: #dee2e6;
+            margin: 3em 0;
+        }
+        .exercise, .reflection-questions {
+            background-color: #e9ecef;
+            border-left: 5px solid #007bff;
+            padding: 1.5em;
+            margin-top: 2em;
+            margin-bottom: 2em;
+            border-radius: 4px;
+        }
+        .exercise h4, .reflection-questions h4 {
+            color: #0056b3;
+        }
+        .container {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+        .pagination-nav {
+            margin-top: 3em;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* NOVOS ESTILOS PARA NAVBAR */
+        .navbar {
+            background-color: #ffffff !important; /* Fundo branco para a navbar */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08); /* Sombra suave para destacar */
+            border-radius: 8px; /* Cantos arredondados */
+            margin-bottom: 3em; /* Mais espaço abaixo da navbar */
+            padding: 0.8em 1.5em; /* Padding interno */
+        }
+        .navbar-brand {
+            font-weight: 700; /* Mais bold */
+            font-size: 1.4em;
+            color: #2c3e50 !important; /* Cor mais escura para o texto da marca */
+        }
+        .nav-link {
+            color: #34495e !important; /* Cor padrão mais suave */
+            font-weight: 500;
+            padding: 0.5em 1em; /* Ajusta padding para botões */
+            transition: color 0.3s ease-in-out; /* Transição suave na cor */
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #007bff !important; /* Cor de destaque ao passar o mouse ou ativo */
+            background-color: #e9f5ff; /* Fundo suave ao passar o mouse */
+            border-radius: 5px; /* Cantos arredondados */
+        }
+        .navbar-toggler {
+            border: none; /* Remove a borda padrão */
+        }
+        .navbar-toggler:focus {
+            box-shadow: none; /* Remove o foco padrão */
+        }
+
+        /* NOVOS ESTILOS PARA IMAGENS */
+        figure {
+            margin: 2.5em auto; /* Ajusta margem para figuras */
+            padding: 0;
+            border-radius: 10px; /* Cantos arredondados para a figura */
+            overflow: hidden; /* Garante que a imagem arredondada não vaze */
+            background-color: #fff; /* Fundo branco para a figura */
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Sombra mais pronunciada */
+            max-width: 100%; /* Garante que a figura não exceda o contêiner */
+            display: block; /* Garante que figure se comporte como um bloco */
+        }
+        figure.cover-image img, figure.chapter-image img {
+            border-radius: 0; /* Remove border-radius individual das imagens dentro da figura */
+            box-shadow: none; /* Remove sombra individual da imagem */
+            transition: transform 0.3s ease-in-out; /* Transição para efeito hover */
+        }
+        figure img:hover {
+            transform: scale(1.02); /* Leve zoom ao passar o mouse */
+        }
+        figcaption {
+            background-color: #f0f4f7; /* Fundo suave para a legenda */
+            padding: 0.8em 1em;
+            color: #4a5d73;
+            font-size: 0.85em;
+            text-align: center;
+            border-top: 1px solid #e0e6eb; /* Borda superior para separar da imagem */
+        }
+        figure.cover-image {
+            width: 80%; /* Capa um pouco menor para destaque */
+            max-width: 400px;
+        }
+        figure.cover-image img {
+            border-bottom-left-radius: 0; /* Ajusta borda da imagem na capa */
+            border-bottom-right-radius: 0;
+        }
+        figure.cover-image figcaption {
+            border-bottom-left-radius: 10px; /* Arredonda a legenda na capa */
+            border-bottom-right-radius: 10px;
+        }
+        figure.chapter-image img {
+            border-radius: 8px; /* Mantém a imagem do capítulo um pouco arredondada */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        figure.chapter-image figcaption {
+            border-radius: 0 0 8px 8px; /* Arredonda apenas a base da legenda */
+        }
+        /* Estilo específico para a foto de perfil na página 'Sobre o Autor' */
+        figure.profile-image img {
+            border-radius: 50%; /* Redonda */
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        figure.profile-image figcaption {
+            display: none; /* Não exibe legenda para foto de perfil se não quiser */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">A Jornada da Consciência</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo1.html">Capítulo 1</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo2.html">Capítulo 2</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo3.html">Capítulo 3</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo4.html">Capítulo 4</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo5.html">Capítulo 5</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="capitulos/capitulo6.html">Capítulo 6</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="sobre-o-autor.html">Sobre o Autor</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="agradecimentos-e-recursos.html">Agradecimentos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <h1>A Jornada da Consciência: Navegando entre o Caos e a Paz Interior</h1>
+            <p class="author">Por: Sua Consciência & Gemini</p>
+        </header>
+
+        <hr class="section-break">
+
+        <figure class="cover-image">
+            <img src="http://googleusercontent.com/image_generation_content/17" alt="Capa do E-book: A Jornada da Consciência" class="img-fluid">
+            <figcaption>Capa do E-book: Um convite visual à jornada da transformação interior.</figcaption>
+        </figure>
+
+        <hr class="section-break">
+
+        <h2>Prefácio</h2>
+        <p>A vida é uma dança constante entre opostos: a busca por desafios e o anseio por paz, a solidão na felicidade e o desejo de compartilhar a bonança com todos. Neste e-book, convidamos você a uma jornada de autoconhecimento, explorando as profundezas da mente e do espírito. Baseado em diálogos inspiradores, este material é um convite à reflexão sobre como percebemos o mundo, como criamos nossa realidade e como podemos encontrar um "céu na Terra" – começando de dentro para fora.</p>
+
+        <hr class="section-break">
+
+        <h2>Índice</h2>
+        <ul class="list-group">
+            <li class="list-group-item"><a href="capitulos/capitulo1.html">Capítulo 1: O Peso na Mente: Um Sinal, Não uma Loucura</a></li>
+            <li class="list-group-item"><a href="capitulos/capitulo2.html">Capítulo 2: A Dualidade da Existência: Desafio vs. Paz</a></li>
+            <li class="list-group-item"><a href="capitulos/capitulo3.html">Capítulo 3: Meu Estado Natural de Ser: A Missão de Transmutar</a></li>
+            <li class="list-group-item"><a href="capitulos/capitulo4.html">Capítulo 4: A Nova Geração: Semeando Sonhos e Perspectivas</a></li>
+            <li class="list-group-item"><a href="capitulos/capitulo5.html">Capítulo 5: De Dentro para Fora: O Milagre de Criar a Própria Realidade</a></li>
+            <li class="list-group-item"><a href="capitulos/capitulo6.html">Capítulo 6: O Único Tempo Que Existe: Vivendo no Agora</a></li>
+            <li class="list-group-item"><a href="sobre-o-autor.html">Sobre o Autor</a></li>
+            <li class="list-group-item"><a href="agradecimentos-e-recursos.html">Agradecimentos e Recursos Recomendados</a></li>
+        </ul>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/6fm3k7R6x7w" crossorigin="anonymous"></script>
+</body>
+</html>
